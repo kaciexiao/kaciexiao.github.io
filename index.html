@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Yue Xiao | Multimodal AI and Computer Vision</title>
-  <meta name="description" content="Yue Xiao is a software engineer in Dongguan, China, interested in multimodal AI, computer vision and voice interfaces. Explore project work, education and experience.">
+  <title>Yue Xiao | Multimodal AI Evaluation and Reliability</title>
+  <meta name="description" content="Yue Xiao is a software engineer in Dongguan, China, working on AI applications for smart glasses, with experience in computer vision and multimodal generative AI. Research interests focus on the evaluation and reliability of multimodal AI systems.">
   <meta name="theme-color" content="#fdfdfc">
   <link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ctitle%3EY%3C%2Ftitle%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2213%22%20fill%3D%22%2317191c%22%2F%3E%3Cpath%20fill%3D%22white%22%20d%3D%22M10%2012h11l11%2018%2011-18h11L37%2039v14H27V39z%22%2F%3E%3C%2Fsvg%3E">
   <style>
@@ -206,7 +206,7 @@
     <section id="about" class="profile" aria-labelledby="name">
       <h1 id="name">Yue Xiao <span lang="zh-CN">肖悦</span></h1>
       <p class="role" data-zh="智能眼镜软件开发工程师">Smart Glasses Software Development Engineer</p>
-      <p class="bio" data-zh="我为智能眼镜开发语音交互功能，之前参与了虚拟试衣系统的开发。我的研究兴趣是多模态人工智能和计算机视觉，尤其关注图像与文字描述不一致时，生成模型会保留哪些视觉细节，以及如何评估生成结果的一致性。">I build voice interfaces for smart glasses. Before that, I worked on virtual try-on systems. My research interests lie in multimodal AI and computer vision. I’m particularly interested in which visual details a model preserves when an image and its description disagree, and how consistently it does so across repeated trials.</p>
+      <p class="bio" data-zh="我是一名从事智能眼镜 AI 应用开发的软件工程师，拥有计算机视觉和多模态生成式人工智能领域的实践经验。我的研究兴趣主要集中在多模态人工智能系统的评估与可靠性，尤其关注输入数据质量、跨模态信息不一致及误差传播对模型性能的影响。">I am a software engineer working on AI applications for smart glasses, with previous experience in computer vision and multimodal generative AI. My research interests centre on the evaluation and reliability of multimodal AI systems, particularly the effects of input data quality, cross-modal inconsistencies and error propagation on model performance.</p>
       <div class="quick">
         <button type="button" id="open-cv" aria-haspopup="dialog">
           <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 1.8h7l5 5V18H4zM11 2v5h5M7 10h6M7 13.5h6"/></svg>
@@ -398,7 +398,7 @@
       for (const [el, en] of translations) el.textContent = zh ? el.dataset.zh : en;
       langButton.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
       menu.setAttribute('aria-label', zh ? '菜单' : 'Menu');
-      document.title = zh ? '肖悦 | 多模态人工智能与计算机视觉' : pageTitle;
+      document.title = zh ? '肖悦 | 多模态人工智能评估与可靠性' : pageTitle;
       renderCV();
     }
     setLanguage(new URL(location.href).searchParams.get('lang') === 'zh');
