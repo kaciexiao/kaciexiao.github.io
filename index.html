@@ -66,7 +66,7 @@
     .credit{margin:18px 0 0 88px;font-size:.8125rem;color:var(--hint)}
     .lines article{display:grid;grid-template-columns:1fr auto;column-gap:32px;align-items:start}
     .lines article+article{border-top:1px solid var(--hair);margin-top:19px;padding-top:19px}
-    .lines article> :not(.date){grid-column:1}
+    .lines article> :is(h3,.copy,.institution){grid-column:1}
     .lines .date{grid-area:1/2/3/3;color:var(--hint);font-size:.898rem;text-align:right;margin-top:1px;font-variant-numeric:tabular-nums}
     .lines .institution{font-size:.95rem;margin-top:3px}
     .lines .copy{margin-top:8px;max-width:830px;font-size:.975rem}
